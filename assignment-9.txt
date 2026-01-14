@@ -1,0 +1,17 @@
+git config --global user.name Mohammed Zain
+git config --global user.email zainninja7@gmail.com
+git init 
+git add 1.c
+git commit -m "Added 1.c"
+git add 2.c
+git commit -m "Added 2.c"
+git add 3.c
+git commit -m "Added 3.c"
+git add 4.c
+git commit -m "Added 4.c"
+git add 5.c
+git commit -m "Added 5.c"
+git log --oneline
+git show
+git log -n 5 --pretty=format:"%h - %an : %ar : %s "
+5c41929 -instinctone7 , 2 minutes ago : Added files
